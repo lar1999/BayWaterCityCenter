@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bay Water City Center</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Bay Water City Center</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <!-- Updated to your image in the main folder -->
+            <img src="GoldenGateImage.jpg" alt="Bay Water City Center Hall">
+            <div class="hero-overlay"></div>
+            <div class="hero-text">
+                <h2>The Best of The Bay</h2>
+                <p>The best place to book your wedding, concert, or conference!</p>
+                <a href="#contact" class="btn">Book Now</a>
+            </div>
+        </section>
+
+        <section class="featured-events">
+            <h2>Featured Events</h2>
+            <div class="events-container">
+                <article>
+                    <img src="event1.jpg" alt="Rock n Roll Set List">
+                    <h3>Rock n Roll Night</h3>
+                    <p>Dance the night away with your favorite songs.</p>
+                </article>
+                <article>
+                    <img src="event2.jpg" alt="Guest Lecturers">
+                    <h3>Tech Panel</h3>
+                    <p>Attend the live lecture teaching newcomers how to build their first app.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Book Your Event</h2>
+            <form action="#" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5"></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Bay Water City Center | 
+            <a href="#">Facebook</a> | 
+            <a href="#">Instagram</a> | 
+            <a href="#">Twitter</a>
+        </p>
+    </footer>
+</body>
+</html>
